@@ -1,0 +1,37 @@
+# =========================
+# GLOBAL
+# =========================
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# =========================
+# LARAVEL (BACKEND)
+# =========================
+be-maru-dry-fruits/vendor/
+be-maru-dry-fruits/node_modules/
+be-maru-dry-fruits/storage/logs/
+be-maru-dry-fruits/storage/framework/cache/
+be-maru-dry-fruits/storage/framework/sessions/
+be-maru-dry-fruits/storage/framework/views/
+be-maru-dry-fruits/.phpunit.result.cache
+
+# =========================
+# REACT (FRONTEND)
+# =========================
+fe-mary-dry-fruits/node_modules/
+fe-mary-dry-fruits/dist/
+fe-mary-dry-fruits/build/
+fe-mary-dry-fruits/.vite/
+fe-mary-dry-fruits/.next/
+
+# =========================
+# IDE / OS
+# =========================
+.vscode/
+.idea/
+*.suo
+*.user
+*.cache
